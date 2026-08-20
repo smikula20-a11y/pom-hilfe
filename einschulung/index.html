@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Einrichten und loslegen - Place of Motion</title>
+<meta name="description" content="Dein Place-of-Motion-Zugang in sechs Schritten: Honorardaten, Logo, erste eigene Übung, Patient, erster Plan, Honorarnote.">
+<meta name="robots" content="noindex, nofollow"><!-- Kundenseite, kein Suchmaschinen-Ziel -->
+<meta name="theme-color" content="#8BA83A">
+<link rel="icon" href="/assets/pom-mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-800.woff2" crossorigin>
+<link rel="stylesheet" href="/shared/tokens.css">
+<link rel="stylesheet" href="/einschulung/einschulung.css">
+</head>
+<body>
+<div class="es">
+
+  <header class="es__head">
+    <!-- Vollstaendiges Logo (Bildmarke oliv + Wortmarke dunkel), nicht die
+         Bildmarke allein. Es sitzt auf einer weissen Kachel, weil die
+         Wortmarke dunkel ist und auf dem oliven Band sonst absaeuft -
+         dieselbe Loesung wie beim Praxis-Logo auf den Lead-Seiten.
+         Ein zusaetzlicher Schriftzug "Place of Motion" daneben waere
+         der Markenname zweimal. -->
+    <div class="es__mark">
+      <img src="/assets/pom-logo.svg" alt="Place of Motion" width="94" height="58">
+    </div>
+    <h1 class="es__h1">Einrichten und loslegen</h1>
+    <p class="es__sub">Sechs Schritte, rund zwanzig Minuten. Die ersten drei stellst du einmal ein
+      und nie wieder. Die letzten drei sind dein erster Durchlauf - genau der Ablauf, den du danach
+      bei jedem Patienten hast.</p>
+  </header>
+
+  <main class="es__body">
+
+    <ul class="ueber">
+      <li class="ueber__t">Einmalig einrichten</li>
+      <li><a href="#s1"><span class="no">1</span><span><b>Honorardaten</b> <i>· Adresse und IBAN</i></span></a></li>
+      <li><a href="#s2"><span class="no">2</span><span><b>Logo und Praxisname</b> <i>· der Name ist Pflicht, das Logo nicht</i></span></a></li>
+      <li><a href="#s3"><span class="no">3</span><span><b>Erste eigene Übung</b> <i>· deine Übungen neben der Bibliothek</i></span></a></li>
+      <li class="ueber__t">Der erste Durchlauf</li>
+      <li><a href="#s4"><span class="no">4</span><span><b>Patient anlegen</b> <i>· ohne Patient kein Plan</i></span></a></li>
+      <li><a href="#s5"><span class="no">5</span><span><b>Ersten Plan rausgeben</b> <i>· der eigentliche Schritt</i></span></a></li>
+      <li><a href="#s6"><span class="no">6</span><span><b>Zahlung erfassen und Honorarnote</b> <i>· wenn du verrechnen willst</i></span></a></li>
+    </ul>
+
+    <p class="teil">Einmalig einrichten</p>
+
+    <!-- ================================================================
+         SCHRITT 1 - HONORARDATEN
+         Steht bewusst VOR dem Logo, obwohl Logo der huebschere Einstieg
+         waere: Honorardaten sind das einzige harte Tor. Ohne sie laesst
+         die App keinen Plan kostenpflichtig vergeben, und die Meldung
+         dazu kommt erst mitten in der Vergabe - also in dem Moment, in
+         dem ein Patient danebensteht.
+         ================================================================ -->
+    <section class="step" id="s1">
+      <span class="step__no">Schritt 1</span>
+      <h2 class="step__h">Honorardaten</h2>
+      <p class="step__why">Solange hier etwas fehlt, kannst du einen Plan nur verschenken.
+        Beim Klick auf „Kostenpflichtig“ bricht die App sonst mit „Geschäftsdaten unvollständig“ ab -
+        und zwar erst dann, wenn du schon mitten in der Vergabe bist.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>dein Kürzel oben rechts</b><span class="pf">→</span>
+        <b>Praxis-Daten</b><span class="pf">→</span>
+        <b>Honorardaten</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Praxis-Daten</p>
+            <p class="ui__kicker">Erscheinen auf deinen Honorarnoten</p>
+          </div>
+          <div class="ui__tabs">
+            <div class="ui__tab">Branding</div>
+            <div class="ui__tab ui__tab--on">Honorardaten <span class="ui__badge">2</span></div>
+          </div>
+          <div class="ui__body">
+
+            <div>
+              <span class="lab">Adresse <span class="req">*</span></span>
+              <div class="hi">
+                <div class="zeile"><div class="in">Straße</div><div class="in w4">Nr.</div></div>
+                <div class="zeile" style="margin-top:9px"><div class="in w4">PLZ</div><div class="in">Stadt</div></div>
+                <div class="in" style="margin-top:9px">Land (optional, Standard Österreich)</div>
+              </div>
+            </div>
+
+            <div>
+              <span class="lab">Steuerstatus</span>
+              <div class="radio radio--on">
+                <span class="dot"></span>
+                <span><b>MTD-Heilbehandlung</b><span>Unecht USt-befreit nach § 6 Abs 1 Z 19 UStG. Standard für Physiotherapeut:innen.</span></span>
+              </div>
+              <div class="radio" style="margin-top:8px">
+                <span class="dot"></span>
+                <span><b>Kleinunternehmer</b><span>USt-befreit nach § 6 Abs 1 Z 27 UStG. Umsatz unter Schwellenwert.</span></span>
+              </div>
+              <div class="radio" style="margin-top:8px">
+                <span class="dot"></span>
+                <span><b>USt-pflichtig</b><span>Dann wird die UID-Nummer zum Pflichtfeld.</span></span>
+              </div>
+            </div>
+
+            <div class="zeile">
+              <div><span class="lab">UID-Nummer <span class="opt">(optional)</span></span><div class="in">ATU…</div></div>
+              <div><span class="lab">Steuernummer</span><div class="in">z.B. 12-345/6789</div></div>
+            </div>
+
+            <div>
+              <span class="lab">IBAN <span class="req">*</span></span>
+              <div class="in hi">AT12 1234 1234 1234 1234</div>
+            </div>
+
+            <div>
+              <span class="lab">BIC <span class="opt">(optional)</span></span>
+              <div class="in">BKAUATWW</div>
+            </div>
+
+            <div class="zeile">
+              <div><span class="lab">Telefon</span><div class="in">+43 …</div></div>
+              <div><span class="lab">E-Mail</span><div class="in">praxis@example.at</div></div>
+            </div>
+
+            <div>
+              <span class="lab">Leistungsbezeichnung</span>
+              <div class="in">Physiotherapeutische Beratung inkl. digitalem Heimübungsplan</div>
+            </div>
+
+            <div class="knopf">Speichern</div>
+          </div>
+        </div>
+        <figcaption class="cap">Grün umrandet sind die Felder, um die es in diesem Schritt geht.
+          Der Zähler am Reiter oben zeigt mit, wie viele Pflichtfelder noch offen sind.
+          Was genau Pflicht ist, steht gleich unter dem Bild.</figcaption>
+      </figure>
+
+      <p class="merk">Der Dialog ist länger, als er auf den ersten Blick aussieht.
+        <b>Weiter unten im selben Reiter</b> kommen IBAN, BIC, Telefon, E-Mail und Leistungsbezeichnung.
+        Bis dorthin scrollen, sonst bleibt die IBAN leer.</p>
+
+      <!-- Die Pflicht/Freiwillig-Tabelle ist der Kern des Schritts. Der
+           Dialog selbst sagt es nur halb: Der rote Stern an der IBAN
+           steht immer da, obwohl die App sie nur bei Ueberweisung
+           verlangt (requireIban: paymentMethod === 'transfer' in
+           PlanAssignmentModal). Und Telefon/E-Mail/Leistungsbezeichnung
+           tragen gar keine Kennzeichnung, obwohl sie freiwillig sind -
+           wer das nicht weiss, fuellt aus Vorsicht alles aus oder bricht
+           ab, weil er die Steuernummer gerade nicht zur Hand hat. -->
+      <div class="pflicht">
+        <p class="pflicht__t">Was die App verlangt</p>
+        <ul>
+          <li><span class="ja">Pflicht</span><span><b>Adresse</b> - Straße, PLZ und Stadt. Land kannst du leer lassen, dann gilt Österreich.</span></li>
+          <li><span class="ja">Pflicht</span><span><b>IBAN</b> - aber nur, wenn du später <b>Überweisung</b> als Zahlungsart wählst.
+            Bei Bar oder Karte verlangt die App sie nicht und druckt auch keine Bankverbindung.
+            Trag sie trotzdem gleich ein, sonst stehst du beim ersten Überweisungsfall wieder hier.</span></li>
+          <li><span class="ja">Pflicht</span><span><b>UID-Nummer</b> - nur, wenn du oben auf <b>USt-pflichtig</b> stellst.
+            Für Physiotherapie ist <b>MTD-Heilbehandlung</b> der Normalfall, und dann braucht es keine.</span></li>
+          <li><span class="nein">frei</span><span><b>Telefon, E-Mail, Steuernummer, BIC</b> - blockieren nichts.
+            Sie stehen im Absenderblock deiner Honorarnote, sobald sie ausgefüllt sind. Leer heißt nur: stehen nicht drauf.</span></li>
+          <li><span class="nein">frei</span><span><b>Leistungsbezeichnung</b> - leer lassen ist völlig in Ordnung.
+            Dann druckt die App von selbst „Physiotherapeutische Beratung inkl. digitalem Heimübungsplan“.
+            Nur ändern, wenn du deine Leistung anders benennen willst.</span></li>
+        </ul>
+      </div>
+
+      <p class="warn"><b>Ein Pflichtfeld steckt im anderen Reiter:</b> der <b>Praxis-/Inhabername</b>
+        unter „Branding“. Ohne ihn bricht die kostenpflichtige Vergabe genauso ab, auch wenn hier alles
+        grün ist. Das ist Schritt 2 - mach ihn gleich mit.</p>
+    </section>
+
+    <!-- ================================================================
+         SCHRITT 2 - LOGO
+         Vorher/Nachher statt Erklaerung. Der Nutzen des Schritts ist rein
+         optisch - ein Satz darueber ueberzeugt schlechter als zwei
+         Belege nebeneinander.
+         ================================================================ -->
+    <section class="step" id="s2">
+      <span class="step__no">Schritt 2</span>
+      <h2 class="step__h">Logo und Praxisname</h2>
+      <p class="step__why">Derselbe Dialog wie eben, nur der linke Reiter - und hier steckt das dritte
+        Pflichtfeld: <b>Praxis-/Inhabername</b>. Ohne ihn bricht die kostenpflichtige Vergabe ab,
+        selbst wenn die Honorardaten vollständig sind. Das Logo daneben ist freiwillig, macht aber
+        den Unterschied zwischen einem Beleg mit Absender und einem ohne.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>dein Kürzel oben rechts</b><span class="pf">→</span>
+        <b>Praxis-Daten</b><span class="pf">→</span>
+        <b>Branding</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Praxis-Daten</p>
+            <p class="ui__kicker">Erscheint auf deinen Honorarnoten und PDF-Plänen</p>
+          </div>
+          <div class="ui__tabs">
+            <div class="ui__tab ui__tab--on">Branding</div>
+            <div class="ui__tab">Honorardaten</div>
+          </div>
+          <div class="ui__body">
+
+            <div>
+              <span class="lab">Praxis-/Inhabername</span>
+              <div class="in hi">z.B. Stefan Mikula</div>
+            </div>
+
+            <div>
+              <span class="lab">Neues Logo hochladen</span>
+              <div class="drop hi">
+                <b>Datei wählen</b>
+                <span>PNG oder JPG · max. 2 MB · wird automatisch auf max. 800×800 px skaliert</span>
+              </div>
+            </div>
+
+            <div>
+              <span class="lab">Dokumentfarbe</span>
+              <p class="hint" style="margin:0 0 8px">Deine Praxisfarbe auf Patienten-Plan und Honorarnote.</p>
+              <div class="zeile">
+                <div class="in in--fill" style="flex:0 0 46px;background:#8BA83A;border-color:#7a9633">&nbsp;</div>
+                <div class="in">Farbcode (Hex, ohne Raute)</div>
+              </div>
+            </div>
+
+            <div class="knopf">Speichern</div>
+          </div>
+        </div>
+      </figure>
+
+      <div class="vn">
+        <div>
+          <p class="vn__t">Ohne Logo</p>
+          <div class="beleg">
+            <div class="beleg__kopf" style="border-bottom-color:var(--s200)">
+              <span class="beleg__leer"></span>
+              <span><span class="beleg__nam">Deine Praxis</span><span class="beleg__adr">Musterstraße 1 · 9020 Klagenfurt</span></span>
+            </div>
+            <div class="beleg__zeile" style="width:82%"></div>
+            <div class="beleg__zeile" style="width:64%"></div>
+            <div class="beleg__zeile" style="width:73%"></div>
+          </div>
+        </div>
+        <div>
+          <p class="vn__t">Mit Logo</p>
+          <div class="beleg">
+            <div class="beleg__kopf">
+              <!-- Platzhalter, KEIN POM-Logo. An dieser Stelle steht auf dem
+                   echten Beleg das Logo der Praxis - haette hier die
+                   POM-Bildmarke gestanden, waere die Aussage des Vergleichs
+                   genau falsch herum. -->
+              <span class="beleg__logo beleg__logo--platz" aria-hidden="true">DP</span>
+              <span><span class="beleg__nam">Deine Praxis</span><span class="beleg__adr">Musterstraße 1 · 9020 Klagenfurt</span></span>
+            </div>
+            <div class="beleg__zeile" style="width:82%"></div>
+            <div class="beleg__zeile" style="width:64%"></div>
+            <div class="beleg__zeile" style="width:73%"></div>
+          </div>
+        </div>
+      </div>
+      <p class="cap">Derselbe Beleg, einmal ohne und einmal mit. Das Logo sitzt auf jedem Patientenplan
+        und auf jeder Honorarnote, die du ausstellst.</p>
+
+      <p class="warn"><b>Ein Fallstrick beim Namen:</b> Der Praxis-/Inhabername wird auch als
+        Empfänger auf der Bankverbindung gedruckt. Er muss deshalb mit dem Kontoinhaber übereinstimmen -
+        sonst steht auf der Honorarnote ein anderer Name als auf dem Konto, auf das überwiesen werden soll.</p>
+    </section>
+
+    <!-- ================================================================
+         SCHRITT 3 - EIGENE UEBUNG
+         Der Grund im ersten Satz ist keine Marketing-Behauptung, sondern
+         der belegte Blocker: Wer nur die halbe Uebungsauswahl hat, baut
+         einen Teils-Teils-Plan - und fuer den verlangt man ungern Geld.
+         ================================================================ -->
+    <section class="step" id="s3">
+      <span class="step__no">Schritt 3</span>
+      <h2 class="step__h">Erste eigene Übung hochladen</h2>
+      <p class="step__why">Die Bibliothek deckt viel ab, aber nicht deine Handgriffe. Fehlen die,
+        wird jeder Plan ein Teils-Teils-Plan - und für einen halben Plan verlangt man ungern Geld.
+        Einmal ausprobieren reicht; danach weißt du, dass es geht.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>Bibliothek</b><span class="pf">→</span>
+        <b>Eigene Übung</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Eigene Übung</p>
+          </div>
+          <div class="ui__body">
+            <div class="zeile">
+              <div class="drop" style="padding:16px"><b>Video aufnehmen</b><span>Kamera direkt öffnen</span></div>
+              <div class="drop hi" style="padding:16px"><b>Video auswählen</b><span>Datei vom Gerät</span></div>
+            </div>
+            <p class="hint">Hoch- und Querformat sind beide in Ordnung.
+              <b style="color:var(--s600)">Bitte keine Patient:innen filmen.</b></p>
+            <div>
+              <span class="lab">Titel</span>
+              <div class="in">z. B. Schulterdrücken im Stand</div>
+            </div>
+            <div class="zeile">
+              <div class="knopf knopf--still">Zurück</div>
+              <div class="knopf" style="flex:2">Hochladen</div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="cap">Nach dem Hochladen bleibst du kurz im Dialog: Du wählst noch
+          Start- und Endbild aus, das dauert ein paar Sekunden.</figcaption>
+      </figure>
+
+      <p class="merk">Am Handy geht beides - <b>direkt filmen</b> oder eine fertige Datei nehmen.
+        Am Laptop ist es die Dateiauswahl. Eigene Videos gibt es ab dem PRO-Zugang.</p>
+    </section>
+
+    <p class="teil teil--zwei">Der erste Durchlauf</p>
+
+    <!-- ================================================================
+         SCHRITT 4 - PATIENT ANLEGEN
+         Steht zwischen Einrichtung und Plan, weil hier die Trennung
+         zwischen "einmal einstellen" und "jedes Mal" verlaeuft. Der
+         eigentliche Inhalt ist die 400-Euro-Regel: Sie ist die einzige
+         Stelle der ganzen Strecke, an der ein Versaeumnis nicht nur
+         nervt, sondern eine bereits ausgestellte Honorarnote unbrauchbar
+         macht - korrigierbar nur ueber Storno und Neuausstellung.
+         ================================================================ -->
+    <section class="step" id="s4">
+      <span class="step__no">Schritt 4</span>
+      <h2 class="step__h">Patient anlegen</h2>
+      <p class="step__why">Ein Plan geht immer an einen Patienten, also braucht es den zuerst.
+        Das dauert zehn Sekunden - nur der Name ist Pflicht. Eine Sache lohnt sich trotzdem
+        gleich mitzumachen, sonst holt sie dich später ein: die Adresse.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>Patienten-Manager</b><span class="pf">→</span>
+        <b>Neuer Patient</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Neuer Patient</p>
+            <p class="ui__kicker">Plan direkt zuweisen &amp; QR erstellen</p>
+          </div>
+          <div class="ui__body">
+            <div>
+              <span class="lab">Name <span class="req">*</span></span>
+              <div class="in hi">Max Mustermann</div>
+            </div>
+            <div>
+              <span class="lab">E-Mail <span class="opt">(optional)</span></span>
+              <div class="in">patient@email.com</div>
+            </div>
+            <div class="drop hi" style="padding:14px">
+              <b>+ Adresse hinzufügen</b>
+              <span>zugeklappt, bis du es aufmachst</span>
+            </div>
+            <div class="knopf">Patient anlegen</div>
+          </div>
+        </div>
+        <figcaption class="cap">Die Adresse ist hinter dem Aufklapper versteckt und sieht dadurch
+          aus wie eine Nebensache. Ist sie nicht - siehe unten.</figcaption>
+      </figure>
+
+      <p class="warn"><b>Die 400-Euro-Regel.</b> Ab einem Rechnungsbetrag von <b>400 €</b> verlangt
+        § 11 UStG die Adresse des Patienten auf der Honorarnote. Darunter nicht. Die App lässt dich
+        trotzdem speichern und warnt nur - dann steht aber eine Honorarnote in der Welt, die
+        <b>nicht UStG-konform</b> ist, und die bekommst du nur noch über Storno und Neuausstellung
+        weg. Trag die Adresse gleich hier ein, dann kann dir das nie passieren.</p>
+
+      <p class="merk">Der <b>Name ist Pflicht</b>, sobald du kostenpflichtig vergibst - auch das
+        ist § 11 UStG, eine Honorarnote braucht einen Empfänger. Bei einem verschenkten Plan
+        interessiert es die App nicht. Die <b>E-Mail</b> ist immer freiwillig: Der Patient bekommt
+        seinen Plan über QR-Code und Link, nicht per Mail.</p>
+    </section>
+
+    <!-- ================================================================
+         SCHRITT 5 - ERSTER PLAN
+         Die Aktivierungsschwelle. Bewusst ohne Bezahl-Zwang formuliert:
+         Ein verschenkter Plan zaehlt hier voll - POM hat auch fuer
+         Therapeuten Wert, die nichts verrechnen. Das Verrechnen ist
+         deshalb ein eigener Schritt danach und keine Bedingung hier.
+         ================================================================ -->
+    <section class="step" id="s5">
+      <span class="step__no">Schritt 5</span>
+      <h2 class="step__h">Ersten Plan rausgeben</h2>
+      <p class="step__why">Der eigentliche Schritt. Alles davor war Vorbereitung.
+        Am besten am selben Tag mit einem echten Patienten - ein Testplan an dich selbst
+        beantwortet die einzige Frage nicht, die zählt: wie er ankommt.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>Plan öffnen</b><span class="pf">→</span>
+        <b>Vergeben</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Plan vergeben</p>
+            <p class="ui__kicker">Patient, Plan und Bezahlung wählen - QR &amp; Link werden erstellt</p>
+          </div>
+          <div class="ui__body">
+            <div>
+              <span class="gruppe">Patient</span>
+              <div class="in in--fill" style="margin-top:7px">M. Beispiel · 42</div>
+            </div>
+            <div>
+              <span class="gruppe">Plan</span>
+              <div class="in in--fill" style="margin-top:7px">Schulter · Woche 1-3</div>
+            </div>
+            <div>
+              <span class="gruppe">Vergabe</span>
+              <div class="zeile" style="margin-top:7px">
+                <div class="radio radio--on"><span class="dot"></span><span><b>Kostenlos</b></span></div>
+                <div class="radio"><span class="dot"></span><span><b>Kostenpflichtig</b></span></div>
+              </div>
+            </div>
+            <div class="knopf">Kostenlos vergeben</div>
+          </div>
+        </div>
+        <figcaption class="cap">Der Patient bekommt einen QR-Code und einen Link.
+          Kein Login, keine App, kein Konto - er scannt und sieht seine Übungen.</figcaption>
+      </figure>
+
+      <p class="merk"><b>Kostenlos ist ein vollwertiger Weg.</b> Wenn du beim ersten Mal nichts
+        verlangen willst, ist das kein halber Schritt - der Plan ist derselbe, und die zehn Minuten
+        Erklärarbeit, die du sonst pro Patient investierst, sparst du trotzdem.
+        Verrechnen ist eine zweite Entscheidung, und die ist der nächste Schritt.</p>
+
+      <p class="warn"><b>Wenn beim Klick auf „Kostenpflichtig“ eine Meldung kommt</b> -
+        „Geschäftsdaten unvollständig“ oder „Adresse für Honorarnote fehlt“ - dann fehlt etwas
+        aus Schritt 1 oder 4. Der Dialog führt dich direkt dorthin; danach landest du wieder hier.</p>
+    </section>
+
+    <!-- ================================================================
+         SCHRITT 6 - ZAHLUNG UND HONORARNOTE
+         Die zweite Stufe. Bewusst als eigener Schritt und nicht als
+         Variante von Schritt 5: Wer verschenkt, ist trotzdem aktiviert,
+         und ein Schritt, den man ueberspringen darf, muss auch als
+         solcher erkennbar sein.
+         ================================================================ -->
+    <section class="step" id="s6">
+      <span class="step__no">Schritt 6</span>
+      <h2 class="step__h">Zahlung erfassen und Honorarnote</h2>
+      <p class="step__why">Derselbe Dialog wie eben, nur die andere Kachel. Du erfasst, was der
+        Patient gezahlt hat, und die Honorarnote entsteht daraus von selbst - du schreibst keine
+        Rechnung, du hakst eine Zahlung ab.</p>
+
+      <p class="weg"><span class="weg__lab">Wo:</span>
+        <b>Plan vergeben</b><span class="pf">→</span>
+        <b>Kostenpflichtig</b>
+      </p>
+
+      <figure class="frame">
+        <div class="ui">
+          <div class="ui__head">
+            <p class="ui__title">Plan vergeben</p>
+            <p class="ui__kicker">Patient, Plan und Bezahlung wählen - QR &amp; Link werden erstellt</p>
+          </div>
+          <div class="ui__body">
+            <div>
+              <span class="gruppe">Vergabe</span>
+              <div class="zeile" style="margin-top:7px">
+                <div class="radio"><span class="dot"></span><span><b>Kostenlos</b></span></div>
+                <div class="radio radio--on"><span class="dot"></span><span><b>Kostenpflichtig</b></span></div>
+              </div>
+            </div>
+            <div>
+              <span class="lab">Zahlungsart</span>
+              <div class="zeile hi">
+                <div class="knopf knopf--still" style="flex:1">Bar</div>
+                <div class="knopf knopf--still" style="flex:1;opacity:.45">Karte</div>
+                <div class="knopf knopf--still" style="flex:1">Überw.</div>
+              </div>
+            </div>
+            <div>
+              <span class="lab">Betrag</span>
+              <div class="in hi">0,00 €</div>
+            </div>
+            <div class="knopf">Kostenpflichtig vergeben</div>
+          </div>
+        </div>
+        <figcaption class="cap">„Karte“ ist ausgegraut, solange du kein Kartenterminal in den
+          Praxis-Einstellungen aktiviert hast. Der Betrag muss größer als null sein.</figcaption>
+      </figure>
+
+      <!-- Marken hier bewusst NEUTRAL (pflicht--arten): In Schritt 1 heisst
+           die olive Marke "Pflicht". Dieselbe Farbe an "Überw." wuerde
+           behaupten, Ueberweisung sei vorgeschrieben. Es sind hier
+           Bezeichner, keine Wertung. -->
+      <div class="pflicht pflicht--arten">
+        <p class="pflicht__t">Was die Zahlungsart entscheidet</p>
+        <ul>
+          <li><span class="nein">Bar</span><span>Das Dokument heißt <b>Barbeleg</b>. Keine Bankverbindung darauf -
+            die Rechnung ist ja schon beglichen. Die IBAN aus Schritt 1 wird hier nicht verlangt.</span></li>
+          <li><span class="nein">Karte</span><span>Ebenfalls <b>Barbeleg</b>, gleiche Logik.
+            Erst verfügbar, wenn das Kartenterminal in den Praxis-Einstellungen an ist.</span></li>
+          <li><span class="nein">Überw.</span><span>Das Dokument heißt <b>Honorarnote</b> und trägt deine
+            Bankverbindung - Name, IBAN und, falls hinterlegt, BIC. <b>Nur hier</b> ist die IBAN aus
+            Schritt 1 Pflicht.</span></li>
+        </ul>
+      </div>
+
+      <p class="merk">Danach liegt jede Note unter <b>Honorarnoten</b>: mit Filter nach Zeitraum,
+        Zahlart und Patient, mit dem Status <b>Ausstehend</b> oder <b>Bezahlt</b>, und als
+        CSV-Export für die Buchhaltung. Eine offene Note stellst du dort auf „Auf Bezahlt setzen“ -
+        das Bezahldatum kannst du dabei zurückdatieren, wenn das Geld schon früher da war.</p>
+
+      <p class="warn"><b>Eine ausgestellte Honorarnote lässt sich nicht bearbeiten.</b> Korrigieren
+        geht nur über Storno und Neuausstellung - so wie es das Gesetz auch von einer Rechnung auf
+        Papier verlangt. Deshalb lieber einmal kurz auf Betrag und Zahlungsart schauen, bevor du
+        vergibst.</p>
+    </section>
+
+    <!-- ================================================================
+         HIER STANDEN ZWEI LINKS AUF p/beispiel-brief/plan.html und
+         honorar.html ("So sieht deine Honorarnote aus"). RAUS am
+         19.08.2026, und zwar aus einem inhaltlichen Grund, nicht aus
+         einem technischen:
+
+         Jene Seiten gehoeren zur Brief-Kampagne. Ihr Ausstiegsbalken
+         fuehrt "Zurueck zu deiner Seite" auf eine Lead-Landing mit
+         Founding-Member-Zaehler und Termin-Knopf - ein Verkaufsangebot
+         also, das der Leser dieser Seite bereits gekauft hat. Der Weg
+         endet damit im falschen Trichter.
+
+         Die Seiten selbst sind byte-eingefroren (tools/lint-leads
+         vergleicht alle Brief-Leads gegen die Vorlage), sie zu
+         entschaerfen ist also keine Option. Wenn die Ergebnisansicht
+         zurueckkommen soll, dann als eigene Vorschauseite unter
+         /einschulung/, ohne fremde Fussleiste.
+         ================================================================ -->
+    <div class="schluss">
+      <h2>Das ersetzt die Einschulung nicht</h2>
+      <p>Diese sechs Schritte nehmen dem Einschulungstermin das Formularausfüllen ab, damit wir
+        die Zeit für das verwenden, was man nicht auf eine Seite schreiben kann: wie du den Plan
+        beim Patienten ansprichst, und was in deinem Alltag hakt.</p>
+      <p id="es-termin-text" hidden></p>
+      <a class="termin" id="es-termin" href="#" hidden>Einschulungstermin ausmachen</a>
+
+      <div class="geprueft"><span class="pkt"></span>
+        <span>Gegen die App geprüft am <b id="es-geprueft">-</b>.
+          Wenn ein Dialog bei dir anders aussieht, sag bitte Bescheid.</span></div>
+    </div>
+
+  </main>
+
+  <!-- Pflicht: die Seite gehoert zu einem kommerziellen Angebot.
+       Absolute Links auf die Wurzel-Website, gefuellt von footer.js -
+       Rechtstexte werden dort gepflegt, nicht hier ein zweites Mal. -->
+  <footer class="es__footer">
+    <a id="hilfe-impressum" href="#" target="_blank" rel="noopener">Impressum</a><span>·</span>
+    <a id="hilfe-datenschutz" href="#" target="_blank" rel="noopener">Datenschutz</a><span>·</span>
+    <a id="hilfe-agb" href="#" target="_blank" rel="noopener">AGB</a>
+  </footer>
+</div>
+
+<script src="/einschulung/einschulung.js"></script>
+<script src="/shared/footer.js"></script>
+<!-- Vercel Web Analytics (cookieless) + Filter fuer eigene Zugriffe.
+     Reihenfolge ist Absicht: analytics.js registriert beforeSend, BEVOR
+     Vercels script.js die Queue abarbeitet. Details: p/shared/analytics.js -->
+<script defer src="/shared/analytics.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
