@@ -538,11 +538,43 @@
       <p>Diese sechs Schritte nehmen dem Einschulungstermin das Formularausfüllen ab, damit wir
         die Zeit für das verwenden, was man nicht auf eine Seite schreiben kann: wie du den Plan
         beim Patienten ansprichst, und was in deinem Alltag hakt.</p>
-      <p id="es-termin-text" hidden></p>
-      <a class="termin" id="es-termin" href="#" hidden>Einschulungstermin ausmachen</a>
+      <!-- ⚠️ Terminlink: eigenes Calendly-Ereignis fuer die Einschulung.
+           NICHT das 20-Minuten-Erstgespraech der Briefkampagne (/30min) -
+           das ist ein Verkaufstermin fuer Fremde. Wer den Link tauscht:
+           vorher selbst oeffnen und pruefen, ob Ereignisname, Dauer und
+           Vor-Puffer stimmen. Beim Slug /30min heisst das Ereignis in
+           Wahrheit "Erstgespraech"; der Name im Link sagt nichts ueber
+           den Inhalt. Ein Vor-Puffer groesser 0 frisst ueber den
+           Google-Kalender-Abgleich still Termine weg. -->
+      <a class="termin" href="https://calendly.com/placeofmotion/einschulung-place-of-motion">Einschulungstermin ausmachen</a>
 
+      <!-- ⚠️ DAS DATUM IST EIN VERSPRECHEN, KEIN SCHMUCK.
+           Es sagt dem Leser, wie alt die Anleitung ist. Regel dazu: Wer in
+           place-of-motion den Praxis-Daten-Dialog, den Upload-Dialog, den
+           Patienten-Dialog oder die Plan-Vergabe anfasst, geht diese
+           Strecke nach und setzt das Datum hier neu. Eine veraltete
+           Anleitung ist schlechter als gar keine - sie schickt den Kunden
+           an eine Stelle, die es nicht mehr gibt, und er glaubt dann, er
+           sei zu ungeschickt.
+
+           Es steht bewusst als Klartext hier und wird nicht per Skript
+           eingesetzt: Ein fest stehender Wert, der nur mit JavaScript
+           erscheint, fehlt ueberall dort, wo keins laeuft - und ausgerechnet
+           dieser Wert soll gegen das Veralten schuetzen.
+
+           Geprueft gegen:
+             src/components/PracticeDataModal.tsx   (Reiter "Branding" / "Honorardaten")
+             src/components/VideoUploadModal.tsx    (Dialog "Eigene Übung")
+             src/components/PatientManager.tsx      (Dialog "Neuer Patient")
+             src/components/PlanAssignmentModal.tsx (Patient/Plan/Vergabe; dort auch
+               requireIban: paymentMethod === 'transfer' und die 400-EUR-Adressregel)
+             src/components/PaymentStatusMenu.tsx   (Ausstehend/Bezahlt, Bezahldatum)
+             src/components/InvoicesView.tsx        (Uebersicht "Honorarnoten")
+             src/utils/businessDataValidation.ts    (Pflicht: Name, Adresse, IBAN)
+             src/utils/invoiceGenerator.ts          (was gedruckt wird: Barbeleg vs.
+               Honorarnote, Bankblock nur bei Ueberweisung) -->
       <div class="geprueft"><span class="pkt"></span>
-        <span>Gegen die App geprüft am <b id="es-geprueft">-</b>.
+        <span>Gegen die App geprüft am <b>20.08.2026</b>.
           Wenn ein Dialog bei dir anders aussieht, sag bitte Bescheid.</span></div>
     </div>
 
@@ -558,7 +590,6 @@
   </footer>
 </div>
 
-<script src="/einschulung/einschulung.js"></script>
 <script src="/shared/footer.js"></script>
 <!-- Vercel Web Analytics (cookieless) + Filter fuer eigene Zugriffe.
      Reihenfolge ist Absicht: analytics.js registriert beforeSend, BEVOR

@@ -13,7 +13,7 @@ Eigenständiges Repo und eigenes Vercel-Projekt, getrennt von der SaaS-App
 ```
 index.html            Startseite: Übersicht der Anleitungen
 start.css             nur für die Startseite
-einschulung/          "Einrichten und loslegen", sechs Schritte
+einschulung/          "Einrichten und loslegen", sechs Schritte (nur HTML + CSS)
 shared/tokens.css     Farben, Schriften, Reset
 shared/footer.js      Impressum / Datenschutz / AGB auf jeder Seite
 shared/analytics.js   Vercel Web Analytics + Filter für eigene Geräte
@@ -56,9 +56,15 @@ eine Stelle, die es nicht mehr gibt, und er glaubt dann, er sei zu ungeschickt.
 
 Deshalb:
 
-- Am Seitenfuß steht sichtbar ein **Prüfdatum**. Es kommt aus `GEPRUEFT_AM` in
-  `einschulung/einschulung.js`; dort steht auch die Liste der Dateien in
-  `place-of-motion`, gegen die geprüft wurde.
+- Am Seitenfuß steht sichtbar ein **Prüfdatum**, als Klartext im HTML. Direkt
+  darüber steht als Kommentar die Liste der Dateien in `place-of-motion`, gegen
+  die geprüft wurde.
+- **Warum als Klartext und nicht per Skript eingesetzt:** Ein fest stehender
+  Wert, der nur mit JavaScript erscheint, fehlt überall dort, wo keins läuft —
+  und ausgerechnet dieser Wert soll gegen das Veralten schützen. Aufgefallen
+  beim ersten Abruf der Live-Seite: Ohne JavaScript stand dort ein Strich, und
+  der Terminknopf zeigte ins Leere. Beides sind Konstanten und gehören direkt
+  ins HTML. `einschulung/einschulung.js` ist damit ersatzlos entfallen.
 - **Regel:** Wer in `place-of-motion` den Praxis-Daten-Dialog, den Upload-Dialog,
   den Patienten-Dialog oder die Plan-Vergabe anfasst, geht diese Strecke nach und
   setzt das Datum neu.
