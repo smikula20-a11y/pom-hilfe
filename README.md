@@ -15,7 +15,6 @@ index.html            Startseite: Übersicht der Anleitungen
 start.css             nur für die Startseite
 einschulung/          "Einrichten und loslegen", sechs Schritte (nur HTML + CSS)
 shared/tokens.css     Farben, Schriften, Reset
-shared/footer.js      Impressum / Datenschutz / AGB auf jeder Seite
 shared/analytics.js   Vercel Web Analytics + Filter für eigene Geräte
 assets/               Logo, Bildmarke, sieben Schriftdateien
 ```
@@ -46,7 +45,26 @@ Stellen.** Beides passiert selten, die Doppelung ist klein und stabil.
 **Nicht mitkopiert wurde `p/shared/state.js`.** Dort steht der
 Founding-Member-Zähler, der Checkout-Schalter und der Kampagnen-Calendly-Link
 — Zustand der Briefkampagne, den in einem Kundenbereich niemand pflegt. Die
-drei Rechtslinks stehen stattdessen direkt in `shared/footer.js`.
+drei Rechtslinks stehen stattdessen als Klartext im HTML jeder Seite.
+
+## Kein JavaScript für Inhalte
+
+Impressum/Datenschutz/AGB, das Prüfdatum und der Terminlink standen anfangs in
+zwei kleinen Skripten. Der erste Abruf der Live-Seite **ohne** JavaScript zeigte,
+warum das falsch herum war: Die Rechtslinks hatten kein Ziel, beim Prüfdatum
+stand ein Strich, der Terminknopf zeigte auf `#`.
+
+In einem echten Browser sieht man das nie. Trotzdem sind es alles **Konstanten**,
+und zwei davon haben eine Aufgabe, die keine Abhängigkeit verträgt: Die
+Impressumspflicht verlangt „leicht und unmittelbar auffindbar", und das Prüfdatum
+soll gegen veraltete Anleitungen schützen.
+
+Alles steht jetzt direkt im HTML. `einschulung/einschulung.js` und
+`shared/footer.js` sind ersatzlos entfallen. Geladen wird nur noch die
+Analytics — ohne jede Wirkung auf den Inhalt.
+
+**Preis:** Die drei Rechtslinks stehen in zwei Dateien. Ändert sich einer, beide
+anfassen.
 
 ## Drift — die eigentliche Gefahr
 

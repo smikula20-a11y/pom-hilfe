@@ -580,17 +580,30 @@
 
   </main>
 
-  <!-- Pflicht: die Seite gehoert zu einem kommerziellen Angebot.
-       Absolute Links auf die Wurzel-Website, gefuellt von footer.js -
-       Rechtstexte werden dort gepflegt, nicht hier ein zweites Mal. -->
+  <!-- Pflicht: die Seite gehoert zu einem kommerziellen Angebot, damit
+       greift § 5 ECG (dazu § 25 MedienG) - "leicht und unmittelbar
+       auffindbar". Jede Seite hier ist einzeln verlinkbar, der Kunde
+       kommt oft direkt auf eine Unterseite und sieht die Startseite nie.
+
+       ⚠️ Die Adressen stehen als Klartext hier und werden NICHT per
+       Skript eingesetzt. Sie taten es bis 20.08.2026, und beim ersten
+       Abruf der Live-Seite ohne JavaScript hatten alle drei kein Ziel.
+       Bei einer gesetzlichen Auffindbarkeitspflicht ist das die falsche
+       Abhaengigkeit - drei feste Adressen brauchen kein Skript.
+       Sie stehen dadurch in zwei Dateien (hier und in der Startseite);
+       aendert sich eine, beide anfassen.
+
+       Die Rechtstexte selbst leben auf der Wurzel-Website und werden
+       dort gepflegt - zwei Fassungen desselben Textes driften sonst
+       auseinander, und die veraltete steht dann auf der Seite, die ein
+       Fremder zuerst sieht. -->
   <footer class="es__footer">
-    <a id="hilfe-impressum" href="#" target="_blank" rel="noopener">Impressum</a><span>·</span>
-    <a id="hilfe-datenschutz" href="#" target="_blank" rel="noopener">Datenschutz</a><span>·</span>
-    <a id="hilfe-agb" href="#" target="_blank" rel="noopener">AGB</a>
+    <a href="https://placeofmotion.com/impressum" target="_blank" rel="noopener">Impressum</a><span>·</span>
+    <a href="https://placeofmotion.com/datenschutz" target="_blank" rel="noopener">Datenschutz</a><span>·</span>
+    <a href="https://placeofmotion.com/agb" target="_blank" rel="noopener">AGB</a>
   </footer>
 </div>
 
-<script src="/shared/footer.js"></script>
 <!-- Vercel Web Analytics (cookieless) + Filter fuer eigene Zugriffe.
      Reihenfolge ist Absicht: analytics.js registriert beforeSend, BEVOR
      Vercels script.js die Queue abarbeitet. Details: p/shared/analytics.js -->
